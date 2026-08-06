@@ -2,7 +2,7 @@
   "name": "rooyify-frontend",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://sudheernaidu18.github.io/rooyify",
+  "homepage": "https://sudheernaidu18.github.io/Hairjourneytracker",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",

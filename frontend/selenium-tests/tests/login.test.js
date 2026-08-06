@@ -19,7 +19,7 @@ describe('Rooyify Web Login Test', function () {
 
   it('Should log in successfully with valid credentials', async function () {
     // Read base URL from env, default to local/tunnel check
-    const baseUrl = process.env.BASE_URL || 'https://sudheernaidu18.github.io/rooyify';
+    const baseUrl = process.env.BASE_URL || 'https://sudheernaidu18.github.io/Hairjourneytracker';
     await driver.get(baseUrl);
 
     // Locate fields using Stable IDs (Step 12)
