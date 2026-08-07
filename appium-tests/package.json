@@ -1,0 +1,13 @@
+{
+  "name": "rooyify-appium-mobile-tests",
+  "version": "1.0.0",
+  "description": "Appium Mobile E2E Tests and Report Generator",
+  "main": "login-tests.js",
+  "scripts": {
+    "test": "node login-tests.js"
+  },
+  "dependencies": {
+    "webdriverio": "^8.32.4",
+    "xlsx": "^0.18.5"
+  }
+}
