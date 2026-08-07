@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Hairjourneytracker/static/css/main.12c866cd.css",
-    "main.js": "/Hairjourneytracker/static/js/main.743f7c02.js",
+    "main.js": "/Hairjourneytracker/static/js/main.41e17de0.js",
     "index.html": "/Hairjourneytracker/index.html",
     "main.12c866cd.css.map": "/Hairjourneytracker/static/css/main.12c866cd.css.map",
-    "main.743f7c02.js.map": "/Hairjourneytracker/static/js/main.743f7c02.js.map"
+    "main.41e17de0.js.map": "/Hairjourneytracker/static/js/main.41e17de0.js.map"
   },
   "entrypoints": [
     "static/css/main.12c866cd.css",
-    "static/js/main.743f7c02.js"
+    "static/js/main.41e17de0.js"
   ]
 }
